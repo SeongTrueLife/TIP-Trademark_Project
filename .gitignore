@@ -40,7 +40,8 @@ logs/
 *.log
 
 # AI Model Weights & Cache
-models/
+# models/ 폴더 자체를 무시하지 않고 안의 내용물만 무시하도록 변경
+models/*
 *.pt
 *.pth
 *.safetensors
