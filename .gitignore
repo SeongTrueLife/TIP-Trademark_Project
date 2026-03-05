@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+logs/
+*.log
+
+# AI Model Weights & Cache
+models/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Allow custom trained models (Whitelist)
+!data-collection-pipeline/models/best.pt
+!data-collection-pipeline/models/resnet50_triplet_final.pth
+
+# Backend Specific Ignores
+pipeline-job.yaml
+job.yaml
+.amlignore
+conda.yaml
+ml-2.41.1-py3-none-any.whl
+pytest.ini
+schedule.txt
+schedule.yaml
+setup_azure_resources.sh
+절차.txt
+.cursor/rules/tip-project-architecture.mdc
+
+# Data and Outputs
+data/
+dataset/
+output_results/
+RAG_DB_file_bea/
+*.csv
+*.xlsx
+*.db
+*.sqlite3
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
