@@ -175,7 +175,9 @@
 | **Korean NLP** | MeCab-ko, g2pk, jamo, rapidfuzz | 형태소 단위 분해, 한국어 독자적 발음 변환 시스템화 |
 | **Infra & Cloud** | Azure ML Pipeline, Docker | 일일 크론(Cron) 배치 파이프라인 스케줄러, 컨테이너 리눅스 에코시스템 격리 구성 |
 
-제가 프로젝트 매니저 및 인퍼런스 엔진 코어로서 직접 구현하고 트러블슈팅한 핵심 기술 구현 과정에 대해 설명드리겠습니다.
+제가 프로젝트 매니저 및 인퍼런스 엔진 코어로서 직접 구현하고 트러블슈팅한 핵심 기술 구현 과정에 대해 설명드리겠습니다. 보다 자세한 트러블 슈팅 과정에 관한 사항항은 아래 노션 링크를 따라가면 보실 수 있습니다. 
+(객체탐지 모델 : https://www.notion.so/1-2e613333b16b80099d3eec0f093e2dd3?source=copy_link)
+(앙상블 모델 : https://www.notion.so/5-2ed13333b16b80f289c2c7acd3921d3c?source=copy_link)
 
 ### 1. 상표 객체 탐지(Crop) 파이프라인 고도화 (YOLOv11 + SAM)
 **용도 : 실제 환경(간판, 의류 등)의 노이즈 이미지에서 상표만 정밀하게 누끼(Segmentation)를 따내 후속 AI 모델들의 인식률 파괴적 향상**
